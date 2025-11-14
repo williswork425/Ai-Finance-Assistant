@@ -56,7 +56,7 @@ finance_chatbot_app/
 
 Clone the repository
    bash
-   git clone https://github.com/your-username/finance-chatbot-app.git
+   git clone https://github.com/williswork425/finance-chatbot-app.git
    cd finance-chatbot-app
    
 
